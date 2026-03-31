@@ -8,11 +8,17 @@ namespace PraktikumADO
     {
         SqlConnection conn;
         SqlCommand cmd;
+
         public Form1()
         {
             InitializeComponent();
         }
-
+       private void Koneksi()
+        {
+            conn = new SqlConnection(
+             "Data Source=VILHAZEEE\\YAEMIKO;Initial Catalog=DBAkademikADO;Integrated Security=True"
+            );
+        }
         private void btnConnect_Click(object sender, EventArgs e)
         {
 
