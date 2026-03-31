@@ -27,6 +27,10 @@ namespace PraktikumADO
                 conn.Open();
                 MessageBox.Show("Koneksi Berhasil");
             }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
         }
     }
 }
