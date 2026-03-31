@@ -36,6 +36,7 @@
             this.txtHasil = new System.Windows.Forms.TextBox();
             this.btnHitungDosen = new System.Windows.Forms.Button();
             this.btnUpdateSKS = new System.Windows.Forms.Button();
+            this.btnProdi = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // btnConnect
@@ -114,11 +115,21 @@
             this.btnUpdateSKS.UseVisualStyleBackColor = true;
             this.btnUpdateSKS.Click += new System.EventHandler(this.btnUpdateSKS_Click);
             // 
+            // btnProdi
+            // 
+            this.btnProdi.Location = new System.Drawing.Point(443, 315);
+            this.btnProdi.Name = "btnProdi";
+            this.btnProdi.Size = new System.Drawing.Size(109, 38);
+            this.btnProdi.TabIndex = 8;
+            this.btnProdi.Text = "Prodi";
+            this.btnProdi.UseVisualStyleBackColor = true;
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.btnProdi);
             this.Controls.Add(this.btnUpdateSKS);
             this.Controls.Add(this.btnHitungDosen);
             this.Controls.Add(this.txtHasil);
@@ -144,6 +155,7 @@
         private System.Windows.Forms.TextBox txtHasil;
         private System.Windows.Forms.Button btnHitungDosen;
         private System.Windows.Forms.Button btnUpdateSKS;
+        private System.Windows.Forms.Button btnProdi;
     }
 }
 
