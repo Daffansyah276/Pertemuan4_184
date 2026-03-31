@@ -123,6 +123,7 @@
             this.btnProdi.TabIndex = 8;
             this.btnProdi.Text = "Prodi";
             this.btnProdi.UseVisualStyleBackColor = true;
+            this.btnProdi.Click += new System.EventHandler(this.btnProdi_Click);
             // 
             // Form1
             // 
